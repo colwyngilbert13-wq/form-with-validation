@@ -1,7 +1,7 @@
 <?php
 // include_once: if index.php already loaded validate.php, don't load it again
 // (loading it twice would redeclare clean_input() and cause a fatal error)
-include_once 'validate.php';
+include_once 
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -23,6 +23,8 @@ include_once 'validate.php';
         echo "<p>No valid submission received.</p>";
     }
    // echo '<meta http-equiv="refresh" content="10;url=http://--index.php">';
+   include("db_config.php");
+   echo '<meta http-equiv "refresh' content="10;"
     ?>
 
 </body>
